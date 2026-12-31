@@ -16,7 +16,6 @@ I build the feature and I know how to prove it works.
 
 - **[common-allergies-js](https://github.com/Chromeshades/common-allergies-js)** — published npm package for common-allergy data, with TypeScript definitions and a Jest test suite.
 - **[common-allergies-site-poc](https://github.com/Chromeshades/common-allergies-site-poc)** — React front end consuming the package above, with search and filtering.
-- **[race-official-playwright](https://github.com/Chromeshades/race-official-playwright)** — TypeScript Playwright suite for R.A.C.E. (race.social): page object model, fixtures, GitHub Actions CI, axe-core accessibility checks.
 
 ## Background
 
