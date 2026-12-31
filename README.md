@@ -17,6 +17,10 @@ I build the feature and I know how to prove it works.
 - **[common-allergies-js](https://github.com/Chromeshades/common-allergies-js)** — published npm package for common-allergy data, with TypeScript definitions and a Jest test suite.
 - **[common-allergies-site-poc](https://github.com/Chromeshades/common-allergies-site-poc)** — React front end consuming the package above, with search and filtering.
 
+## Also building
+
+Most of my recent work lives in private repos: a mobile/web product built with a small team (React/TypeScript front end, backend services, Playwright end-to-end coverage), plus AI-assisted development workflows — structured prompts, reusable agent skills, and automation that ships and verifies code. Happy to talk through architecture and trade-offs; the code just isn't public.
+
 ## Background
 
 - **SDE I, WebPros (cPanel/WHM)** — WordPress features for the cPanel Meridian theme, WP Squared maintenance, Perl/React development with AI-assisted workflows.
