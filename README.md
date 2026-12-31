@@ -23,6 +23,7 @@ I build the feature and I know how to prove it works.
 - **SDET II / QA II, WebPros** — test automation leadership, Playwright migration, CI/CD integration.
 - **Technical Analyst 1–2 & Team Lead, WebPros (cPanel)** — Linux server diagnostics, 1,000+ defects tracked, patches for high-impact issues, 130+ technical articles on the [cPanel support site](https://support.cpanel.net/hc/en-us/profiles/388935108033-Jason-Brown), mentored 10+ analysts.
 - Earlier: Junior Administrator at HostGator; Team Lead / Advanced Technical Support at Dish Network.
+- **AAS, Computer Information Technology – Computer Networking**, Alvin Community College (2014).
 
 ## Connect
 
