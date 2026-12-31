@@ -19,7 +19,7 @@ I build the feature and I know how to prove it works.
 
 ## Also building
 
-Most of my recent work lives in private repos: a mobile/web product built with a small team (React/TypeScript front end, backend services, Playwright end-to-end coverage), plus AI-assisted development workflows — structured prompts, reusable agent skills, and automation that ships and verifies code. Happy to talk through architecture and trade-offs; the code just isn't public.
+Most of my recent work on GitHub that isn't on a hidden Enterprise account lives in private repos: a mobile/web product built with a small team (React/TypeScript front end, backend services, Playwright end-to-end coverage), plus AI-assisted development workflows — structured prompts, reusable agent skills, and automation that ships and verifies code. Happy to talk through architecture and trade-offs; the code just isn't public.
 
 ## Background
 
