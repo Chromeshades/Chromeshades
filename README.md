@@ -1,37 +1,30 @@
-- 👋 Hi, I’m @Chromeshades
 # Jason Brown
 
-## About Me
+Software engineer at WebPros (cPanel/WHM) shipping TypeScript/React and Perl product features, REST APIs, and AI-assisted development workflows. Previously SDET II: architected the migration from legacy Perl/Selenium and PHP Codeception to a unified TypeScript Playwright framework — 2,000+ end-to-end tests at ~95% pass rate, shared libraries across four product lines, running in GitHub Actions.
 
-Hello! I'm Jason Brown, a Software Development Engineer in Test (SDET) at cPanel (WebPros). With a passion for web hosting and automation, I specialize in ensuring the quality and performance of the cPanel and WHM product through comprehensive automated testing. My primary tool for automation is Playwright, and I predominantly use JavaScript/Typescript for writing tests.
+I build the feature and I know how to prove it works.
 
-## Skills and Expertise
+## Skills
 
-- **Languages**: JavaScript/Typescript, Perl
-- **Automation Tools**: Playwright, Selenium
-- **Frameworks**: Node.js, Jest
-- **CI/CD**: Jenkins, GitLab, GitHub Actions
-- **Version Control**: Git, GitLab, GitHub
-- **Other**: Docker, REST APIs
+- **Languages:** TypeScript, JavaScript, Perl, Bash, SQL
+- **Frontend:** React
+- **Backend / APIs:** Node.js, REST APIs
+- **Testing:** Playwright, Selenium, Jest
+- **CI/CD & tooling:** GitHub Actions, Docker, Git
 
-## Professional Experience
+## Featured projects
 
-### SDET at cPanel (WebPros)
-- Developing and maintaining automated test suites for cPanel and WHM.
-- Implementing end-to-end testing strategies using Playwright and Selenium.
-- Collaborating with development and operations teams to integrate automated tests into CI/CD pipelines.
+- **[common-allergies-js](https://github.com/Chromeshades/common-allergies-js)** — published npm package for common-allergy data, with TypeScript definitions and a Jest test suite.
+- **[common-allergies-site-poc](https://github.com/Chromeshades/common-allergies-site-poc)** — React front end consuming the package above, with search and filtering.
+- **[race-official-playwright](https://github.com/Chromeshades/race-official-playwright)** — TypeScript Playwright suite for R.A.C.E. (race.social): page object model, fixtures, GitHub Actions CI, axe-core accessibility checks.
 
-## Open Source Projects
+## Background
 
-TBD
+- **SDE I, WebPros (cPanel/WHM)** — WordPress features for the cPanel Meridian theme, WP Squared maintenance, Perl/React development with AI-assisted workflows.
+- **SDET II / QA II, WebPros** — test automation leadership, Playwright migration, CI/CD integration.
+- Earlier: technical support and team-lead roles at HostGator and Dish Network; technical articles for the [cPanel support site](https://support.cpanel.net/hc/en-us/profiles/388935108033-Jason-Brown).
 
-## Articles and Contributions
-
-I previously contributed to the cPanel community by writing detailed technical articles and how-tos on various topics, including DNS management, server configurations, and web hosting best practices. You can find these articles on the [cPanel support site](https://support.cpanel.net/hc/en-us/profiles/388935108033-Jason-Brown).
-
-## Connect with Me
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/jaosonbrown/)
-- [GitHub](https://github.com/Chromeshades)
-
-Feel free to reach out if you have any questions about my projects or are interested in collaboration. I'm always open to discussing new ideas and opportunities in automation and web hosting.
+- Houston, TX — remote
