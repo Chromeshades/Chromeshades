@@ -21,7 +21,8 @@ I build the feature and I know how to prove it works.
 
 - **SDE I, WebPros (cPanel/WHM)** — WordPress features for the cPanel Meridian theme, WP Squared maintenance, Perl/React development with AI-assisted workflows.
 - **SDET II / QA II, WebPros** — test automation leadership, Playwright migration, CI/CD integration.
-- Earlier: technical support and team-lead roles at HostGator and Dish Network; technical articles for the [cPanel support site](https://support.cpanel.net/hc/en-us/profiles/388935108033-Jason-Brown).
+- **Technical Analyst 1–2 & Team Lead, WebPros (cPanel)** — Linux server diagnostics, 1,000+ defects tracked, patches for high-impact issues, 130+ technical articles on the [cPanel support site](https://support.cpanel.net/hc/en-us/profiles/388935108033-Jason-Brown), mentored 10+ analysts.
+- Earlier: Junior Administrator at HostGator; Team Lead / Advanced Technical Support at Dish Network.
 
 ## Connect
 
